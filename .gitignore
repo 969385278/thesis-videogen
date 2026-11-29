@@ -1,0 +1,8 @@
+browser-profile/
+inspect/
+results/parallel_fail/
+results/*_uploaded.png
+results/*.log
+results/run_*.out
+__pycache__/
+videos/
